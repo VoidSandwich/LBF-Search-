@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="LBF-Coordinated-Navigation">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/LBF-Coordinated-Navigation.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
